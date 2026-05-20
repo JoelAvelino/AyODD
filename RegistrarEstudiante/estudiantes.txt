@@ -1,0 +1,3 @@
+23920218,Joel Avelino,Ing. Informatica,7.5
+23920235,Mario Hernandez,Ing. Informatica,8.2
+23920240,Cesar Alejandro,Ing. TICS,8.5

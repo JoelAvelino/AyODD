@@ -1,0 +1,3 @@
+Joel Eden,Sistemas Operativos,78.0
+Joel Eden,Inv. Operaciones,80.0
+Joel Eden,Taller Base de Datos,82.0
